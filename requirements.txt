@@ -1,0 +1,7 @@
+# Minimal requirements for CI/CD
+# Full Airflow installation not needed - we only deploy files
+
+databricks-cli
+snowflake-connector-python
+pytest
+boto3
